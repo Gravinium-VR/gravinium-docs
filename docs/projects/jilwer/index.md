@@ -6,7 +6,7 @@ capabilities, reusable systems, and utility functions for VRChat world and
 tooling development.'
 ---
 
-# Jilwer <Badge type="info" text="0.4.0" />
+# Jilwer <Badge type="info" text="0.5.0" />
 
 _Pronounced: Jill-wear (/ˈdʒɪl.wɛr/)_
 

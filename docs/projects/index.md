@@ -25,3 +25,7 @@ It implements:
 - Useful math functions
 - VRChat specific utilities
 - And more
+
+### [Gravinium UnifiedRayTracing](./gurt/)
+
+Gravinium UnifiedRayTracing is a port of the Unity UnifiedRayTracing library to Unity 6.0.

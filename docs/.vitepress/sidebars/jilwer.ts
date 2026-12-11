@@ -35,7 +35,6 @@ export const jilwerSidebar: DefaultTheme.SidebarItem[] = [
           ]},
           { text: 'VRC', items: [
             { text: 'NetworkUtilities', link: '/projects/jilwer/api/vrc/networkutilities' },
-            { text: 'ObjectPoolSpawner', link: '/projects/jilwer/api/vrc/objectpoolspawner' },
           ]},
         ]
       },
